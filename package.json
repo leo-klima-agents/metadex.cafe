@@ -20,15 +20,15 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "viem": "2.58.0"
+    "viem": "2.58.7"
   },
   "devDependencies": {
-    "@ipld/car": "5.4.8",
+    "@ipld/car": "6.2.1",
     "@ipld/dag-pb": "4.2.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "esbuild": "0.28.2",
     "ipfs-unixfs-importer": "17.1.1",
-    "multiformats": "14.0.6",
+    "multiformats": "14.0.8",
     "playwright-core": "1.65.1",
     "prettier": "3.10.1",
     "typescript": "7.0.2"
